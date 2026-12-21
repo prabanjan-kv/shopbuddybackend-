@@ -1,0 +1,16 @@
+{
+  "name": "shopbuddy",
+  "version": "1.0.0",
+  "description": "ShopBuddy: AI shopping and support assistant (Node.js + Claude API)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "mysql2": "^3.27.0"
+  }
+}
