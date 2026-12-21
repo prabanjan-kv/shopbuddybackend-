@@ -29,7 +29,7 @@ try {
 }
 
 const KEY = process.env.GEMINI_API_KEY;
-const MODEL = process.env.MODEL || "gemini-2.5-flash";
+const MODEL = process.env.MODEL || "gemini-3.5-flash-lite";
 const PORT = Number(process.env.PORT) || 10000;
 
 // --------------------------------------------
